@@ -2,9 +2,9 @@
 
 *Contributing to technology that helps people in their everyday lives.*
 
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)![Northeastern](https://img.shields.io/badge/MS%20CS-Northeastern-C8102E?style=flat-square)
+MS in Computer Science, Northeastern University  ·  B.Tech in Electrical Engineering, IIT Roorkee
 
-![IIT Roorkee](https://img.shields.io/badge/B.Tech%20EE-IIT%20Roorkee-1F4E79?style=flat-square)
+[LinkedIn](https://www.linkedin.com/in/tejapapadasu/)  ·  [tejapapadasu@gmail.com](mailto:tejapapadasu@gmail.com)
 
 ---
 
@@ -50,35 +50,15 @@ An MLP classifying electrical faults in synchronous motors, with CNN-based featu
 
 ## 🧰 Tech
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+|  |  |
+| --- | --- |
+| **Languages** | Python · Java · C++ · TypeScript · SQL · MATLAB |
+| **AI / ML** | PyTorch · scikit-learn · SciPy · Transformers (BERT, XLM-R) · LLMs (GPT-4o, LLaVa, MiniCPM-V) · RAG & embeddings · LLM evaluation |
+| **Infrastructure & Cloud** | AWS (EC2, ALB, S3, IoT Core, SES) · Docker · Kubernetes · RabbitMQ · MQTT · WebSocket · REST APIs · CI/CD · Git · Linux |
+| **Data** | MongoDB · MySQL · Neo4j · ChromaDB |
+| **Concepts** | Distributed systems · System design · OOD & design patterns · SOLID · RBAC & data privacy · Unit testing |
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FFCA28?style=flat-square)
-
-![RAG](https://img.shields.io/badge/RAG%20%26%20Embeddings-6E56CF?style=flat-square)![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)---
+---
 
 ## 🏆 Highlights
 
