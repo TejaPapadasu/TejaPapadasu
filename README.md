@@ -51,7 +51,7 @@ decouples real-time WebSocket broadcasting from asynchronous NoSQL persistence.
 `+240%` message write throughput scaling 1→4 instances · `250K` read API calls sustained over a
 30-minute stress test with `500` concurrent threads
 
-### 💼 jobpipe · `Python` `Claude` `LaTeX` `Google APIs` `GitHub Actions`
+### 💼 jobpipe · `Python` `Claude` `Claude Code` `LaTeX` `Google APIs` `GitHub Actions`
 A personal pipeline that takes the busywork out of a job search, running on a schedule in GitHub
 Actions. It pulls postings from company job boards, Simplify's lists, and job-alert emails, screens
 them with Claude, and tailors a one-page resume for each good match. Then it checks every number,
@@ -61,7 +61,7 @@ applies on its own: I review everything and apply myself.
 `27` target companies · `9,780` postings, `69%` filtered out before any AI call · `413` tailored
 resumes · `174` drafts caught by that check · `179` tests against recorded fixtures
 
-### 🤖 Robotics & Control · `C++` `Arduino` `LiDAR` `MATLAB` `Q-learning` `MPC`
+### 🤖 Robotics & Control · `C++` `Arduino` `LiDAR` `MATLAB` `Linux` `Q-learning` `MPC`
 Before software, the physical side of the same idea. A 2-wheeled non-holonomic robot running C++
 firmware I wrote for its Arduino, combining fuzzy-rule control with Q-learning for real-world
 obstacle avoidance. And a Model Predictive Control framework for autonomous vehicle platoons, with
@@ -81,7 +81,7 @@ Three papers accepted at IEEE conferences in 2026:
 
 - *A Contract-First Application Layer Architecture for Multi-Device, Multi-Role Healthcare IoT Systems* — **IEEE AIIoT 2026**, Seattle
 - *HealthBridge AI: An Inclusive and Secure Conversational Assistant for Remote Patient Monitoring* — **IEEE UEMCON 2026**
-- *DEAIB-Centered Design of a Multilingual and Voice-Enabled Healthcare Monitoring Application* — **IEEE UEMCON 2026**
+- *DEIAB-Centered Design of a Multilingual and Voice-Enabled Healthcare Monitoring Application* — **IEEE UEMCON 2026**
 
 ---
 
@@ -90,7 +90,7 @@ Three papers accepted at IEEE conferences in 2026:
 | | |
 |---|---|
 | **Languages** | Python · Java · C++ · TypeScript · SQL · MATLAB |
-| **AI / ML** | PyTorch · scikit-learn · SciPy · Transformers (BERT, XLM-R) · LLMs (GPT-4o, LLaVa, MiniCPM-V, Claude) · RAG & embeddings · LLM evaluation · Prompt engineering |
+| **AI / ML** | PyTorch · scikit-learn · SciPy · Transformers (BERT, XLM-R) · LLMs (GPT-4o, LLaVa, MiniCPM-V, Claude) · RAG & embeddings · LLM evaluation · Prompt engineering · Claude Code |
 | **Infrastructure & Cloud** | AWS (EC2, ALB, S3, IoT Core, SES) · Docker · Kubernetes · RabbitMQ · MQTT · WebSocket · REST APIs · CI/CD (GitHub Actions) · Git · Linux |
 | **Data** | MongoDB · MySQL · Neo4j · ChromaDB |
 | **Concepts** | Distributed systems · System design · Low-level design · OOD & design patterns · SOLID · RBAC & data privacy · Unit testing |
