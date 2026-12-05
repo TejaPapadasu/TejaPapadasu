@@ -107,7 +107,7 @@ Three papers accepted at IEEE conferences in 2026:
 | 🎓 **JEE Advanced** | **Rank 2070 of 1.2M+** → IIT Roorkee |
 | 🧮 **Olympiads** | State and national medals in mathematics, reasoning, and puzzles |
 
-**Certifications:** Deep Learning Specialization — Andrew Ng, Coursera · Prompt Engineering: Build AI Apps with OpenAI — Udemy
+**Certifications:** Deep Learning Specialization — Andrew Ng, Coursera · Prompt Engineering: Build AI Apps with OpenAI — Udemy · Graduate Leadership Institute — Northeastern University
 
 ---
 
